@@ -1,0 +1,11 @@
+langchain==0.3.0
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-postgres
+langchain-huggingface
+psycopg[binary]
+pgvector
+pypdf
+sentence-transformers
+python-dotenv
