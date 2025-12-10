@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+*.pyenv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# virtualenv / env
+venv/
+env/
+ENV/
+.venv/
+
+# IPython / Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs, sqlite, and caches
+*.log
+*.sqlite3
+*.cache/
+
+# Build / distribution
+build/
+dist/
+
+# Sensitive / config
+.env
+*.pem
+*.key
+
+# Large data / outputs (customize)
+data/
+datasets/
+*.csv
+*.parquet
+outputs/
+models/
+checkpoints/
+
+# Git LFS placeholder (if you use LFS)
+*.h5
+*.pt
